@@ -28,3 +28,7 @@ python src/corruption_eval.py
 ```
 
 Run all commands from the project root. Results are saved to `results/`
+
+## Credits
+- Dataset: CIFAKE (Bird & Lotfi, 2024) — https://www.kaggle.com/datasets/birdy654/cifake-real-and-ai-generated-synthetic-images
+- Pretrained model: ResNet-18 with ImageNet weights from torchvision (He et al., 2016)
